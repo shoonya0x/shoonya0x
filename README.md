@@ -1,1 +1,1 @@
-# The Grand Zero of all Zeros
+# The Grand Zero.
